@@ -12,7 +12,7 @@ Full-stack developer and coding mentor. Building reliable web applications and h
 
 **Explore:** [Interactive contribution calendar](https://github.com/Aramo03#js-contribution-activity-description) · [Public commit history](https://github.com/search?q=author%3AAramo03+is%3Apublic&type=commits) · [Repositories](https://github.com/Aramo03?tab=repositories&type=public)
 
-<sub>Public data only; updated weekly. Contributions include more than commits. Public commit count is the GitHub search index for default branches within the displayed date range. Use the interactive GitHub calendar for day-by-day details.</sub>
+<sub>Public data only; updated weekly. Contributions include more than commits. Public commit count is the GitHub search index for default branches within the displayed date range; if search is temporarily incomplete, the last verified commit total is clearly dated. Use the interactive GitHub calendar for day-by-day details.</sub>
 
 ## Teaching & engineering
 
