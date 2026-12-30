@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aram Khalatryan — full-stack developer and coding mentor](assets/banner.svg)
+![Aram Khalatryan — full-stack developer and coding mentor](assets/aurora.svg)
 
 </div>
 
@@ -8,7 +8,7 @@ Full-stack developer and coding mentor. Building reliable web applications and h
 
 ## GitHub activity
 
-[![Public GitHub activity: contributions, indexed public commits, active days, repositories and monthly chart](assets/activity.svg)](https://github.com/Aramo03#js-contribution-activity-description)
+[![Public GitHub activity: contributions, indexed public commits, active days, repositories and monthly chart](assets/dashboard.svg)](https://github.com/Aramo03#js-contribution-activity-description)
 
 **Explore:** [Interactive contribution calendar](https://github.com/Aramo03#js-contribution-activity-description) · [Public commit history](https://github.com/search?q=author%3AAramo03+is%3Apublic&type=commits) · [Repositories](https://github.com/Aramo03?tab=repositories&type=public)
 
