@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96" role="img" aria-label="Teaching, mentoring and engineering practices">
+<defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#191022"/><stop offset="1" stop-color="#100d19"/></linearGradient></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x=".5" y=".5" width="471" height="95" rx="11" fill="url(#card)" stroke="#4c3466"/>
+<rect x="488.5" y=".5" width="471" height="95" rx="11" fill="url(#card)" stroke="#4c3466"/>
+<path d="M16 14V82M504 14V82" stroke="#b77bf1" stroke-width="3" stroke-linecap="round"/>
+<text x="31" y="29" fill="#d7a8ff" font-size="19" font-weight="700">Teaching &amp; mentoring</text>
+<text x="31" y="55" fill="#e4d7f5" font-size="15">Project-based learning · Code reviews</text>
+<text x="31" y="76" fill="#a99ab9" font-size="13">Team workflows · Technical fundamentals</text>
+<text x="519" y="29" fill="#d7a8ff" font-size="19" font-weight="700">Engineering practices</text>
+<text x="519" y="55" fill="#e4d7f5" font-size="15">Testing · CI/CD · Security · Git workflows</text>
+<text x="519" y="76" fill="#a99ab9" font-size="13">Maintainability through testing and review</text>
+</g>
+</svg>
