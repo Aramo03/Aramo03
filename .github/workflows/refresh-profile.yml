@@ -20,12 +20,12 @@ jobs:
       - name: Refresh and validate public data
         run: |
           python3 scripts/update_activity.py
-          python3 -c "import xml.etree.ElementTree as ET; ET.parse('assets/activity.svg')"
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('assets/dashboard.svg')"
       - name: Commit refreshed SVG only
         run: |
-          if git diff --quiet -- assets/activity.svg; then exit 0; fi
+          if git diff --quiet -- assets/dashboard.svg; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/activity.svg
+          git add -- assets/dashboard.svg
           git commit -m 'chore(profile): refresh public activity snapshot'
           git push origin HEAD:main
