@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="254" viewBox="0 0 960 254" role="img" aria-labelledby="title desc">
+<title id="title">Aram Khalatryan — full-stack developer and coding mentor</title>
+<desc id="desc">Black and amethyst gradient with a gently animated terminal, flowing light and typing cursor.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#0b0612"><animate attributeName="stop-color" values="#0b0612;#1c0d31;#0b0612" dur="12s" repeatCount="indefinite"/></stop>
+    <stop offset=".35" stop-color="#341855"><animate attributeName="stop-color" values="#341855;#512576;#341855" dur="12s" repeatCount="indefinite"/></stop>
+    <stop offset=".72" stop-color="#482076"><animate attributeName="stop-color" values="#482076;#302157;#482076" dur="12s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#100b20"/>
+  </linearGradient>
+  <radialGradient id="bloom"><stop stop-color="#9157e9" stop-opacity=".33"/><stop offset="1" stop-color="#9157e9" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ad71ff" stop-opacity="0"/><stop offset=".55" stop-color="#bd94ff" stop-opacity=".75"/><stop offset="1" stop-color="#ad71ff" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="960" height="254" rx="16"/></clipPath>
+  <clipPath id="typing"><rect x="635" y="83" width="225" height="38"><animate attributeName="width" values="0;0;225;225;0" keyTimes="0;.12;.36;.94;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="960" height="254" fill="url(#base)"/>
+ <circle cx="540" cy="90" r="340" fill="url(#bloom)"><animate attributeName="cx" values="440;680;440" dur="13s" repeatCount="indefinite"/></circle>
+ <g fill="none" stroke="url(#line)" stroke-width="1" opacity=".75">
+   <path d="M455 112C545 75 610 155 694 107S843 66 980 120"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M455 112C545 75 610 155 694 107S843 66 980 120;M455 112C545 145 610 75 694 140S843 160 980 120;M455 112C545 75 610 155 694 107S843 66 980 120"/></path>
+   <path d="M455 124C545 90 610 166 694 118S843 75 980 132" opacity=".7"/>
+   <path d="M455 136C545 102 610 178 694 130S843 87 980 144" opacity=".55"/>
+   <path d="M455 148C545 114 610 190 694 142S843 99 980 156" opacity=".45"/>
+   <path d="M455 160C545 126 610 202 694 154S843 111 980 168" opacity=".35"/>
+ </g>
+ <g fill="#d8b4ff" opacity=".65">
+  <circle cx="507" cy="120" r="2"><animate attributeName="opacity" values=".25;.9;.25" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="578" cy="145" r="2.5"><animate attributeName="opacity" values=".8;.15;.8" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="924" cy="191" r="1.7"><animate attributeName="cy" values="185;170;185" dur="5s" repeatCount="indefinite"/></circle>
+ </g>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="33" y="43" font-size="13" font-weight="700" letter-spacing="1.5" fill="#d9b6ff">FULL-STACK / CODING MENTOR</text>
+  <text x="32" y="108" font-size="50" font-weight="700" fill="#faf4ff">Aram Khalatryan</text>
+  <text x="34" y="150" font-size="26" font-weight="700" fill="#ebd8ff">Build with purpose.</text>
+  <text x="34" y="193" font-size="16" fill="#c4b2df">Web apps · APIs · Systems · Education</text>
+  <text x="34" y="225" font-size="13" font-weight="700" letter-spacing="1" fill="#d3a0ff">BUILD / SHIP / TEACH</text>
+ </g>
+ <rect x="614" y="28" width="315" height="198" rx="14" fill="#100b1c" stroke="#a170d0" stroke-opacity=".82"/>
+ <rect x="615" y="29" width="313" height="196" rx="13" fill="none" stroke="#bc8aff" stroke-opacity=".18"/>
+ <g><circle cx="637" cy="49" r="5" fill="#e46f9a"/><circle cx="655" cy="49" r="5" fill="#f0c47c"/><circle cx="673" cy="49" r="5" fill="#6bd5be"/></g>
+ <g font-family="Consolas, 'Courier New', monospace">
+  <text x="635" y="83" font-size="16" fill="#d4a4ff" font-weight="700">$ whoami</text>
+  <text x="635" y="111" font-size="23" fill="#faf2ff" font-weight="700" clip-path="url(#typing)">aramo03</text>
+  <text x="635" y="151" font-size="16" fill="#c8aaee">&gt; developer</text>
+  <text x="635" y="178" font-size="16" fill="#c8aaee">&gt; mentor</text>
+  <rect x="635" y="193" width="11" height="15" rx="1" fill="#ce9cff"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.5s" repeatCount="indefinite"/></rect>
+ </g>
+</g>
+<rect x=".5" y=".5" width="959" height="253" rx="16" fill="none" stroke="#4e366d"/>
+</svg>
