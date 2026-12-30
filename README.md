@@ -8,9 +8,11 @@ Full-stack developer and coding mentor. Building reliable web applications and h
 
 ## GitHub activity
 
-[![Public contributions over the past year, repository count and active days](assets/activity.svg)](https://github.com/Aramo03)
+[![Public GitHub activity: contributions, indexed public commits, active days, repositories and monthly chart](assets/activity.svg)](https://github.com/Aramo03#js-contribution-activity-description)
 
-<sub>Public GitHub contribution calendar and repository count. Contributions include more than just commits. The date on the graphic identifies the snapshot.</sub>
+**Explore:** [Interactive contribution calendar](https://github.com/Aramo03#js-contribution-activity-description) · [Public commit history](https://github.com/search?q=author%3AAramo03+is%3Apublic&type=commits) · [Repositories](https://github.com/Aramo03?tab=repositories&type=public)
+
+<sub>Public data only; updated weekly. Contributions include more than commits. Public commit count is the GitHub search index for default branches within the displayed date range. Use the interactive GitHub calendar for day-by-day details.</sub>
 
 ## Teaching & engineering
 
