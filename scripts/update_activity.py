@@ -95,6 +95,6 @@ def main():
         public=int(json.loads(get("https://api.github.com/users/"+USER))["public_repos"])
         commits=public_commits(min(days),max(days))
         label=datetime.now(timezone.utc).date().isoformat()
-    out=ROOT/"assets/activity.svg";tmp=out.with_suffix(".tmp");tmp.write_text(render(days,public,commits,label),encoding="utf-8");tmp.replace(out)
+    out=ROOT/"assets/dashboard.svg";tmp=out.with_suffix(".tmp");tmp.write_text(render(days,public,commits,label),encoding="utf-8");tmp.replace(out)
     print(sum(days.values()),commits,sum(v>0 for v in days.values()),public)
 if __name__=="__main__":main()
